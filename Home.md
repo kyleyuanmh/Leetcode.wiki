@@ -1,0 +1,2 @@
+Welcome to the Leetcode wiki!
+刚开始的题目在master分支下面，后来的更新全部都放在LeetCode分支里面去了，大家可以在LeetCode分支找哈。
